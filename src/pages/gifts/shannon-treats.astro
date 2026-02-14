@@ -1,0 +1,112 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Shannon's Sweet Treats - Artisanal Chocolates" description="Handcrafted artisanal chocolates made with premium ingredients and lots of love">
+  <main class="min-h-screen flex flex-col items-center justify-center p-8">
+    <div class="max-w-5xl w-full mx-auto space-y-12">
+      
+      <!-- Hero -->
+      <div class="text-center space-y-4">
+        <span class="text-8xl block">🍭</span>
+        <h1 class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-[var(--color-bloom-pink)] to-[var(--color-bloom-orange)] bg-clip-text text-transparent">
+          Shannon's Sweet Treats
+        </h1>
+        <p class="text-2xl text-[var(--text-primary)] max-w-2xl mx-auto">
+          Artisanal handcrafted chocolates made with premium ingredients and lots of love
+        </p>
+      </div>
+
+      <!-- Call to Action -->
+      <div class="text-center">
+        <a 
+          href="https://shannon.technicianb.com" 
+          target="_blank"
+          class="inline-block px-8 py-4 text-xl font-bold rounded-2xl bg-gradient-to-r from-[var(--color-bloom-pink)] to-[var(--color-bloom-orange)] text-[var(--color-shadow)] hover:scale-105 transition-transform shadow-2xl"
+        >
+          Visit Shannon's Sweet Treats →
+        </a>
+        <p class="mt-4 text-sm text-[var(--color-moss)]">
+          View products • Place orders • Contact Shannon
+        </p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="grid md:grid-cols-2 gap-6">
+        
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-pink)]">🍫 Premium Ingredients</h3>
+          <p class="text-[var(--text-primary)]">
+            Made with the finest chocolate, fresh ingredients, and attention to every detail
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-orange)]">🤲 Handcrafted</h3>
+          <p class="text-[var(--text-primary)]">
+            Small-batch production ensures every piece gets the care and quality it deserves
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-yellow)]">🎁 Perfect Gifts</h3>
+          <p class="text-[var(--text-primary)]">
+            Beautiful gift boxes for special occasions, holidays, or just because
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-sky-filtered)]">📦 Easy Ordering</h3>
+          <p class="text-[var(--text-primary)]">
+            Order online with automatic email confirmations for you and Shannon
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Product Showcase -->
+      <div class="p-8 rounded-2xl bg-gradient-to-br from-[var(--color-forest-base)] to-[var(--color-forest-dark)] border border-[var(--color-moss)] shadow-2xl">
+        <h2 class="text-3xl font-bold mb-6 text-center">Product Highlights</h2>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="text-center">
+            <span class="text-5xl block mb-3">🍫</span>
+            <h4 class="text-xl font-bold mb-2">Dark Chocolate Truffles</h4>
+            <p class="text-[var(--color-moss)]">Rich, smooth, and decadent</p>
+          </div>
+
+          <div class="text-center">
+            <span class="text-5xl block mb-3">🥛</span>
+            <h4 class="text-xl font-bold mb-2">Milk Chocolate Assortment</h4>
+            <p class="text-[var(--color-moss)]">Creamy favorites everyone loves</p>
+          </div>
+
+          <div class="text-center">
+            <span class="text-5xl block mb-3">🎁</span>
+            <h4 class="text-xl font-bold mb-2">Custom Gift Boxes</h4>
+            <p class="text-[var(--color-moss)]">Personalized for any occasion</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status -->
+      <div class="text-center p-6 rounded-2xl bg-[var(--color-bloom-pink)]/10 border border-[var(--color-bloom-pink)]/30">
+        <p class="text-lg">
+          <strong class="text-[var(--color-bloom-pink)]">🍭 Now Online!</strong>
+          <span class="text-[var(--text-primary)]"> Order directly at shannon.technicianb.com</span>
+        </p>
+        <p class="text-sm text-[var(--color-moss)] mt-2">
+          Full website with online ordering & email notifications
+        </p>
+      </div>
+
+      <!-- Back Button -->
+      <div class="text-center pt-8">
+        <a href="/gifts" class="inline-block px-6 py-3 rounded-xl bg-[var(--color-sky-filtered)] hover:bg-[var(--color-mist)] transition-colors">
+          ← Back to Gift Sites
+        </a>
+      </div>
+
+    </div>
+  </main>
+</Layout>
