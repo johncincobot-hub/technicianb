@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Forest Canopy Theme - British Racing Green */
+@theme {
+  /* Base British racing green colors */
+  --color-forest-dark: #001810;
+  --color-forest-base: #013220;
+  --color-forest-green: #004225;
+  --color-moss: #006837;
+  --color-bark-dark: #2a1f15;
+  --color-bark: #3d2f1f;
+  --color-earth: #5c4530;
+  
+  /* Blues (sky through leaves) */
+  --color-sky-deep: #0a2a32;
+  --color-sky-filtered: #1e4d5a;
+  --color-mist: #2d6d7a;
+  
+  /* Pops of color */
+  --color-bloom-pink: #ff6b9d;
+  --color-bloom-orange: #ff8c42;
+  --color-bloom-yellow: #ffd166;
+  --color-sunbeam: #ffe66d;
+  
+  /* Neutrals */
+  --color-shadow: #000a05;
+  --color-light: #e8f4e8;
+}
+
+:root {
+  /* Custom properties for easy access */
+  --bg-primary: var(--color-forest-dark);
+  --bg-secondary: var(--color-forest-base);
+  --text-primary: var(--color-light);
+  --text-muted: var(--color-moss);
+  --accent: var(--color-sky-filtered);
+  --accent-bright: var(--color-bloom-pink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(135deg, var(--color-forest-dark) 0%, var(--color-forest-base) 50%, var(--color-sky-deep) 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* iOS-inspired smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default link styles */
+a {
+  color: inherit;
+  text-decoration: none;
+}

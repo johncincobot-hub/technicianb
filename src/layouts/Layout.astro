@@ -1,0 +1,60 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "Building tools and experiences under the forest canopy" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <!-- Hamburger Menu (top right) -->
+    <nav class="fixed top-4 right-4 z-50">
+      <button id="menu-toggle" class="p-3 rounded-2xl bg-[var(--color-forest-base)] backdrop-blur-lg border border-[var(--color-moss)] hover:bg-[var(--color-forest-green)] transition-all duration-300 shadow-lg">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+      
+      <!-- Menu Panel -->
+      <div id="menu-panel" class="hidden absolute top-full right-0 mt-2 w-64 p-6 rounded-2xl bg-[var(--color-forest-base)] backdrop-blur-lg border border-[var(--color-moss)] shadow-2xl">
+        <ul class="space-y-4">
+          <li><a href="/" class="block p-3 rounded-xl hover:bg-[var(--color-forest-green)] transition-colors">🏠 Home</a></li>
+          <li><a href="/apps" class="block p-3 rounded-xl hover:bg-[var(--color-forest-green)] transition-colors">🛠️ Web Apps</a></li>
+          <li><a href="/gifts" class="block p-3 rounded-xl hover:bg-[var(--color-forest-green)] transition-colors">🎁 Gift Sites</a></li>
+          <li><a href="/about" class="block p-3 rounded-xl hover:bg-[var(--color-forest-green)] transition-colors">👤 About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <slot />
+
+    <script>
+      // Hamburger menu toggle
+      const toggle = document.getElementById('menu-toggle');
+      const panel = document.getElementById('menu-panel');
+      
+      toggle?.addEventListener('click', () => {
+        panel?.classList.toggle('hidden');
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!toggle?.contains(e.target as Node) && !panel?.contains(e.target as Node)) {
+          panel?.classList.add('hidden');
+        }
+      });
+    </script>
+  </body>
+</html>

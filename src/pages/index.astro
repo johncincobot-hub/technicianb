@@ -1,17 +1,151 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Technician B - Tools & Experiences">
+  <main class="min-h-screen flex flex-col items-center justify-center p-8">
+    
+    <!-- Hero Section -->
+    <div class="text-center mb-16 space-y-4">
+      <h1 class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-[var(--color-moss)] via-[var(--color-sky-filtered)] to-[var(--color-bloom-pink)] bg-clip-text text-transparent">
+        Technician B
+      </h1>
+      <p class="text-xl md:text-2xl text-[var(--color-moss)] max-w-2xl mx-auto leading-relaxed">
+        "I find purpose in being of use to others by things like tools and experiences, being of value to others and selfishly building a better world for myself and others."
+      </p>
+    </div>
+
+    <!-- iOS-Style Icon Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-4xl w-full">
+      
+      <!-- Shannon's Sweet Treats -->
+      <a href="/gifts/shannon-treats" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-bloom-pink)] to-[var(--color-bloom-orange)]">
+          <span class="text-5xl">🍭</span>
+        </div>
+        <span class="icon-label">Shannon's Sweet Treats</span>
+      </a>
+
+      <!-- HandyKid -->
+      <a href="/gifts/handykid" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-bloom-yellow)] to-[var(--color-bloom-orange)]">
+          <span class="text-5xl">👷‍♂️</span>
+        </div>
+        <span class="icon-label">HandyKid</span>
+      </a>
+
+      <!-- Diagram Downloader -->
+      <a href="/apps/diagram-downloader" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-sky-filtered)] to-[var(--color-mist)]">
+          <span class="text-5xl">⚡️</span>
+        </div>
+        <span class="icon-label">Diagram Downloader</span>
+      </a>
+
+      <!-- Web Apps -->
+      <a href="/apps" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-moss)] to-[var(--color-sky-filtered)]">
+          <span class="text-5xl">🛠️</span>
+        </div>
+        <span class="icon-label">Web Apps</span>
+      </a>
+
+      <!-- Gift Sites -->
+      <a href="/gifts" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-bloom-pink)] to-[var(--color-sky-filtered)]">
+          <span class="text-5xl">🎁</span>
+        </div>
+        <span class="icon-label">Gift Sites</span>
+      </a>
+
+      <!-- About -->
+      <a href="/about" class="app-icon group">
+        <div class="icon-content bg-gradient-to-br from-[var(--color-moss)] to-[var(--color-forest-green)]">
+          <span class="text-5xl">🌲</span>
+        </div>
+        <span class="icon-label">About</span>
+      </a>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-16 text-center text-sm text-[var(--color-moss)]">
+      <p>Built under the forest canopy 🌲 • © {new Date().getFullYear()} Technician B</p>
+    </footer>
+
+  </main>
+</Layout>
+
+<style>
+  /* iOS-Style App Icons */
+  .app-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .app-icon:hover {
+    transform: scale(1.05);
+  }
+
+  .icon-content {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 
+      0 4px 6px rgba(0, 0, 0, 0.3),
+      0 10px 20px rgba(0, 0, 0, 0.2),
+      inset 0 2px 4px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .app-icon:hover .icon-content {
+    box-shadow: 
+      0 8px 12px rgba(0, 0, 0, 0.4),
+      0 16px 32px rgba(0, 0, 0, 0.3),
+      inset 0 2px 4px rgba(255, 255, 255, 0.2);
+  }
+
+  /* iOS shine effect */
+  .icon-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.3) 0%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    border-radius: 1.5rem 1.5rem 50% 50%;
+  }
+
+  .icon-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-align: center;
+    color: var(--text-primary);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 640px) {
+    .icon-content {
+      border-radius: 1.25rem;
+    }
+    
+    .icon-label {
+      font-size: 0.75rem;
+    }
+  }
+</style>

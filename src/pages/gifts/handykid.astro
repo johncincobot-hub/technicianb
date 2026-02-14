@@ -1,0 +1,146 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="HandyKid - Neighborhood Job Board" description="A colorful, hand-drawn style neighborhood job board connecting homeowners with young helpers">
+  <main class="min-h-screen p-8">
+    <div class="max-w-5xl mx-auto space-y-12">
+      
+      <!-- Hero -->
+      <div class="text-center space-y-4">
+        <span class="text-8xl block">👷‍♂️</span>
+        <h1 class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-[var(--color-bloom-yellow)] to-[var(--color-bloom-orange)] bg-clip-text text-transparent">
+          HandyKid
+        </h1>
+        <p class="text-2xl text-[var(--text-primary)] max-w-2xl mx-auto">
+          A neighborhood job board connecting homeowners with young helpers
+        </p>
+      </div>
+
+      <!-- Call to Action -->
+      <div class="text-center">
+        <a 
+          href="http://192.168.0.101:8084" 
+          target="_blank"
+          class="inline-block px-8 py-4 text-xl font-bold rounded-2xl bg-gradient-to-r from-[var(--color-bloom-yellow)] to-[var(--color-bloom-orange)] text-[var(--color-shadow)] hover:scale-105 transition-transform shadow-2xl"
+        >
+          Launch HandyKid →
+        </a>
+        <p class="mt-4 text-sm text-[var(--color-moss)]">
+          Local network access: http://192.168.0.101:8084
+        </p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="grid md:grid-cols-2 gap-6">
+        
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-pink)]">🎨 Playful Design</h3>
+          <p class="text-[var(--text-primary)]">
+            Colored pencil Bauhaus-inspired aesthetic with fun stick figure avatars
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-orange)]">📝 Zero Friction</h3>
+          <p class="text-[var(--text-primary)]">
+            Homeowners post jobs instantly - no account needed
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-bloom-yellow)]">👨‍👩‍👧‍👦 Parent Signup</h3>
+          <p class="text-[var(--text-primary)]">
+            Parents register their kids with custom avatars and notification preferences
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-sky-filtered)]">✅ Job Claiming</h3>
+          <p class="text-[var(--text-primary)]">
+            Kids claim jobs and coordinate with homeowners via SMS/email
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-moss)]">🏡 Local First</h3>
+          <p class="text-[var(--text-primary)]">
+            Runs on your Mac mini - private to your neighborhood
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-moss)] shadow-lg">
+          <h3 class="text-2xl font-bold mb-3 text-[var(--color-mist)]">📦 Auto-Archive</h3>
+          <p class="text-[var(--text-primary)]">
+            Maximum 10 active jobs - older posts automatically archived
+          </p>
+        </div>
+
+      </div>
+
+      <!-- How It Works -->
+      <div class="p-8 rounded-2xl bg-gradient-to-br from-[var(--color-forest-base)] to-[var(--color-forest-dark)] border border-[var(--color-moss)] shadow-2xl">
+        <h2 class="text-3xl font-bold mb-6 text-center">How It Works</h2>
+        
+        <div class="space-y-6">
+          <div class="flex items-start gap-4">
+            <span class="text-4xl flex-shrink-0">🏠</span>
+            <div>
+              <h4 class="text-xl font-bold mb-2">For Homeowners</h4>
+              <p class="text-[var(--color-moss)]">
+                Post jobs in seconds. Add description, location, and optional pay. No account required!
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <span class="text-4xl flex-shrink-0">👨‍👩‍👧‍👦</span>
+            <div>
+              <h4 class="text-xl font-bold mb-2">For Parents</h4>
+              <p class="text-[var(--color-moss)]">
+                Sign up once with your kids' info. Choose stick figure avatars. Set notification preferences. Done!
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <span class="text-4xl flex-shrink-0">👷‍♂️</span>
+            <div>
+              <h4 class="text-xl font-bold mb-2">For Kids</h4>
+              <p class="text-[var(--color-moss)]">
+                Browse jobs, click to claim, coordinate with homeowner. Get paid for helping neighbors!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="p-6 rounded-2xl bg-[var(--color-forest-base)] border border-[var(--color-sky-filtered)]/30">
+        <h3 class="text-xl font-bold mb-3 text-[var(--color-sky-filtered)]">🔧 Built With</h3>
+        <p class="text-[var(--text-primary)]">
+          Node.js + Express • SQLite • Twilio (SMS) • Nodemailer (Email) • Vanilla HTML/CSS/JS
+        </p>
+      </div>
+
+      <!-- Status -->
+      <div class="text-center p-6 rounded-2xl bg-[var(--color-bloom-yellow)]/10 border border-[var(--color-bloom-yellow)]/30">
+        <p class="text-lg">
+          <strong class="text-[var(--color-bloom-yellow)]">Status:</strong>
+          <span class="text-[var(--text-primary)]"> Running locally on Mac mini (192.168.0.101:8084)</span>
+        </p>
+        <p class="text-sm text-[var(--color-moss)] mt-2">
+          Future: Deploy to public subdomain (handykid.technicianb.com) or separate domain
+        </p>
+      </div>
+
+      <!-- Back Button -->
+      <div class="text-center pt-8">
+        <a href="/gifts" class="inline-block px-6 py-3 rounded-xl bg-[var(--color-sky-filtered)] hover:bg-[var(--color-mist)] transition-colors">
+          ← Back to Gift Sites
+        </a>
+      </div>
+
+    </div>
+  </main>
+</Layout>
